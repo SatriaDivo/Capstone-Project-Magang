@@ -1,0 +1,42 @@
+# Python Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Qodo
+.qodo/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment variables
+.env
