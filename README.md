@@ -75,22 +75,6 @@ Analisis K-Means Clustering mengidentifikasi **4 segmen utama** pemudik:
 
 ---
 
-## INSIGHT BISNIS
-
-### Untuk Pemerintah
-- Potensi revenue **Rp 6.87 Miliar** dari premium services
-- Kebutuhan subsidi **Rp 4.74 Miliar** untuk Budget Travelers
-- **Net surplus: Rp 2.13 Miliar** untuk pembangunan infrastruktur
-- WFA Policy didukung **52.81%** responden
-
-### Untuk Operator Transportasi
-- Peluang **dynamic pricing** untuk spread demand
-- **Family packages** untuk segment Middle-Class (6.3%)
-- **VIP services** untuk segment Premium (9.7%)
-- Fokus **capacity planning** pada koridor Jabodetabek-Jateng
-
----
-
 ## KUALITAS DATA
 
 | Metrik | Value |
@@ -110,19 +94,26 @@ Analisis K-Means Clustering mengidentifikasi **4 segmen utama** pemudik:
 **Visualization:** Matplotlib, Seaborn  
 **Statistical Analysis:** SciPy  
 **Machine Learning:** Scikit-learn (K-Means, PCA)  
-**File I/O:** openpyxl, python-docx  
+**File I/O:** openpyxl 
 
 ---
 
 ## LINK DOKUMEN
 
-**Laporan Detail:** [LAPORAN_EDA_LENGKAP.md](LAPORAN_EDA_LENGKAP.md)  
-**Laporan Word (dengan gambar):** [Laporan_EDA_Lengkap_Dengan_Gambar.docx](Laporan_EDA_Lengkap_Dengan_Gambar.docx)  
+**Laporan Lengkap:** [Capstone Project.docx](Capstone%20Project.docx) | [PDF](Capstone%20Project.pdf)  
+
+**Laporan EDA:**
+- [Demografi](Kode%20Program/EDA/Output/eda-demografi.md)
+- [Perilaku Perjalanan](Kode%20Program/EDA/Output/eda-perjalanan.md)
+- [Preferensi Kebijakan](Kode%20Program/EDA/Output/eda-kebijakan.md)
+- [Analisis Statistik](Kode%20Program/EDA/Output/statistical-analysis.md)
+- [Analisis Komparatif](Kode%20Program/EDA/Output/comparative-analysis.md)
+- [Segmentasi Pemudik](Kode%20Program/EDA/Output/segmentation-analysis.md)
+- [Handling Missing Values](Kode%20Program/EDA/Output/handling-missing.md)
+
 **Visualisasi:** [Kode Program/EDA/Output/Visualizations/](Kode%20Program/EDA/Output/Visualizations/)  
 **Processed Datasets:** [Data/Processed/](Data/Processed/)
 
 ---
 
-**Magang Makerindo - Capstone Project Team**  
-**Last Updated:** 5 Februari 2026
 
