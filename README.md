@@ -1,6 +1,6 @@
 # Capstone Project: Analisis Data Perjalanan Mudik Lebaran 2026
 
-> **Magang Makerindo** | **Periode:** Januari - Februari 2026
+> **Magang Makerindo**
 
 ---
 
